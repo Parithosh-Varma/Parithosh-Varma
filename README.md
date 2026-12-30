@@ -22,10 +22,6 @@ The other thread is verification: SnapClaim and SFIP compute and check their num
 
 **[snapclaim](https://github.com/Parithosh-Varma/snapclaim)** — **no guessed numbers.** Point a phone at damage, speak one line, get a claim-ready report where every number is measured, cited, and checked by an independent model. `TypeScript` · [live app](https://snapclaim.pages.dev)
 
-**[puter-pool](https://github.com/Parithosh-Varma/puter-pool)** — **no single-account ceiling.** Pool Puter.com accounts into one OpenAI-compatible endpoint across 400+ models, with auto-failover. `TypeScript`
-
-**[pool-anything](https://github.com/Parithosh-Varma/pool-anything)** — **no one-key bottleneck.** Rotate any provider's keys with round-robin selection, per-key usage and quota tracking, and a drop-in proxy with a web UI. `TypeScript` · [live demo](https://pool-anything.pages.dev)
-
 **[TaskBridge](https://github.com/Parithosh-Varma/TaskBridge)** — **no copy-paste handoff.** Claude dispatches coding work over MCP into a durable SQLite queue: auto-worker, two-way questions, worktree isolation. `Python`
 
 **[filedrop](https://github.com/Parithosh-Varma/filedrop)** — **no file server.** Drop a file, get a 12-character code and QR link; it streams peer-to-peer over WebRTC. `JavaScript`
